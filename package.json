@@ -8,13 +8,21 @@
     "dev": "npx live-server --port=3000",
     "build": "echo 'Static site - no build process needed'"
   },
-  "keywords": ["website", "html", "css", "javascript"],
+  "keywords": [
+    "website",
+    "html",
+    "css",
+    "javascript"
+  ],
   "author": "",
   "license": "MIT",
   "devDependencies": {
     "live-server": "^1.2.2"
   },
   "overrides": {
-    "websocket-driver": "0.8.3"
+    "websocket-driver": "0.8.3",
+    "braces@<3.0.3": "3.0.3",
+    "decode-uri-component@<=0.4.2": "0.5.0",
+    "uuid@<11.1.1": "11.1.1"
   }
 }
